@@ -1,0 +1,24 @@
+[project]
+name = "CNG483-Assignment-2"
+version = "0.1.0"
+description = "Assignment 2 for CNG483"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "kaleido>=1.2.0",
+    "numpy>=2.4.4",
+    "opencv-python>=4.13.0.92",
+    "plotly>=6.7.0",
+]
+
+[tool.pyright]
+typeCheckingMode = "basic"
+pythonVersion = "3.14"
+reportIncompatibleMethodOverride = "none"
+reportUnknownMemberType = "none"
+reportUnknownParameterType = "none"
+
+[dependency-groups]
+dev = [
+    "deptry>=0.25.1",
+]
